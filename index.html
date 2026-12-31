@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>MUSE</title>
+<style>
+body{margin:0;font-family:Arial;background:#070816;color:white;text-align:center;padding:30px}
+.icon{width:130px;height:130px;border-radius:50%;object-fit:cover;margin:20px auto;display:block}
+input{width:75%;padding:14px;border-radius:20px;border:none}
+button{padding:14px 20px;border-radius:20px;border:none;background:#7c3aed;color:white}
+#chat{margin:20px;text-align:left}
+</style>
+</head>
+<body>
+<img src="personal%20project.png" class="icon">
+<h1>MUSE</h1>
+<p>Hi Smoun, naan un personal AI assistant</p>
+<div id="chat"></div>
+<input id="msg" placeholder="Tanglish-la type pannu...">
+<button onclick="send()">Send</button>
+<script>
+function send(){
+ let m=document.getElementById('msg').value;
+ if(!m)return;
+ document.getElementById('chat').innerHTML+='<p><b>Ne:</b> '+m+'</p><p><b>MUSE:</b> Seri Smoun, purinjidhu.</p>';
+ document.getElementById('msg').value='';
+}
+</script>
+</body>
+</html>
